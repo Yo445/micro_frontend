@@ -1,62 +1,86 @@
-.page-container {
+.container {
+  max-width: 1400px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #f3f4f6;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  font-family: 'Arial', sans-serif;
+}
+
+h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #1e40af;
+  text-align: center;
+  margin-bottom: 2.5rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  background: linear-gradient(to right, #1d4ed8, #7c3aed);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.wrapper-container {
   display: flex;
-  gap: 20px;
-  padding: 20px;
-  min-height: 100vh;
-  background: #f9f9f9;
-  box-sizing: border-box;
+  gap: 2rem;
+  flex-wrap: wrap;
 }
 
-/* Movies list */
-.movies-list {
-  flex: 2;
-  background: white;
-  padding: 20px;
-  border-radius: 12px;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
-}
-
-/* Tickets section */
-.tickets-section {
+.wrapper-left,
+.wrapper-right {
   flex: 1;
-  background: white;
-  padding: 20px;
+  min-width: 300px;
+  background-color: #ffffff;
   border-radius: 12px;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  padding: 1.5rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.3s ease;
 }
 
-/* Headings */
-h2 {
-  margin-bottom: 15px;
-  font-size: 1.4rem;
-  color: #333;
+.wrapper-left:hover,
+.wrapper-right:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
 }
 
-/* List items */
-ul {
-  list-style: none;
-  padding: 0;
+.widget {
+  /* Placeholder for widget content; can be styled further based on inner components */
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
 }
 
-li {
-  padding: 8px 0;
-  border-bottom: 1px solid #eee;
-  font-size: 1rem;
-}
-
-li:last-child {
-  border-bottom: none;
-}
-
-/* Responsive */
-@media (max-width: 768px) {
-  .page-container {
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .wrapper-container {
     flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  h1 {
+    font-size: 2.5rem;
   }
 }
 
+@media (max-width: 768px) {
+  .container {
+    padding: 1rem;
+    margin: 1rem;
+  }
 
+  h1 {
+    font-size: 2rem;
+  }
 
+  .wrapper-left,
+  .wrapper-right {
+    padding: 1rem;
+  }
+}
 
-
-
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.75rem;
+  }
+}
